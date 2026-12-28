@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Haris Milavica</title>
-    <meta name="description" content="Portfolio Harisa Milavice, studenta inžinjerske informatike. Projekti u Flutteru, Kotlinu i Reactu: LED Scoreboard, NetCam Toolkit, Fazor i sistem za evidenciju obilazaka.">
+    <meta name="description" content="Portfolio Harisa Milavice: LED Scoreboard, RankArena, Obilazak, NetCam Toolkit, Fazor i hmcode.ba. Aplikacije za Android, Windows i web u Flutteru, Kotlinu, C#/.NET i Reactu.">
     <link rel="canonical" href="https://harismili.github.io/portfolio/">
 
     <meta property="og:type" content="website">
@@ -12,8 +12,8 @@
     <meta property="og:locale" content="bs_BA">
     <meta property="og:url" content="https://harismili.github.io/portfolio/">
     <meta property="og:title" content="Haris Milavica | Portfolio">
-    <meta property="og:description" content="Student inžinjerske informatike. Razvijam aplikacije u Flutteru, Kotlinu i Reactu.">
-    <meta property="og:image" content="https://harismili.github.io/portfolio/images/og-image.jpg?v=2.7">
+    <meta property="og:description" content="Mašinski tehničar i student inžinjerske informatike. Aplikacije za Android, Windows i web, objavljene pod imenom HMCode.">
+    <meta property="og:image" content="https://harismili.github.io/portfolio/images/og-image.jpg?v=2.8">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -21,19 +21,19 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Haris Milavica | Portfolio">
-    <meta name="twitter:description" content="Student inžinjerske informatike. Razvijam aplikacije u Flutteru, Kotlinu i Reactu.">
-    <meta name="twitter:image" content="https://harismili.github.io/portfolio/images/og-image.jpg?v=2.7">
+    <meta name="twitter:description" content="Mašinski tehničar i student inžinjerske informatike. Aplikacije za Android, Windows i web, objavljene pod imenom HMCode.">
+    <meta name="twitter:image" content="https://harismili.github.io/portfolio/images/og-image.jpg?v=2.8">
     <meta name="twitter:image:alt" content="Haris Milavica, mašinski tehničar i student inžinjerske informatike">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- ?v= povećati pri svakoj izmjeni style.css ili script.js, da preglednik ne koristi staru verziju iz keša -->
-    <link rel="stylesheet" href="style.css?v=2.5">
+    <link rel="stylesheet" href="style.css?v=2.8">
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#800000">
-    <script src="script.js?v=2.5"></script>
+    <script src="script.js?v=2.8"></script>
 </head>
 <body>
 
@@ -60,16 +60,24 @@
         <section id="about" class="hero">
             <img src="images/profil.jpg" alt="Haris Milavica" class="hero-photo" width="240" height="240">
             <div class="hero-text">
-                <p class="hero-eyebrow">Student inžinjerske informatike</p>
+                <p class="hero-eyebrow">Mašinski tehničar · Student inžinjerske informatike</p>
                 <h1>Zdravo, ja sam Haris Milavica</h1>
-                <p class="hero-tagline">Razvijam cross-platform aplikacije u Flutteru, Android aplikacije u Kotlinu i web panele u Reactu.</p>
-                <p>Student sam Fakulteta za tehničke studije, smjer Inžinjerska informatika. Prije toga sam više od sedam godina radio kao mašinski tehničar u proizvodnji i održavanju, pa softver razvijam za stvarne potrebe na terenu.</p>
+                <p class="hero-tagline">Razvijam aplikacije za Android, Windows i web: od LED semafora za sportske dvorane do rezultata streljane uživo.</p>
+                <p>Student sam Fakulteta za tehničke studije, smjer Inžinjerska informatika. Prije toga sam više od sedam godina radio kao mašinski tehničar u proizvodnji i održavanju, pa softver razvijam za stvarne potrebe na terenu. Aplikacije objavljujem pod imenom HMCode.</p>
+                <ul class="hero-stats">
+                    <li><strong>6</strong> projekata</li>
+                    <li><strong>3</strong> u stvarnoj upotrebi</li>
+                    <li><strong>1.700+</strong> automatskih testova</li>
+                </ul>
                 <div class="hero-actions">
                     <a href="#projects" class="btn-github">
                         <i class="fas fa-folder-open"></i> Pogledaj projekte
                     </a>
                     <a href="Haris-Milavica-CV.pdf" target="_blank" class="btn-outline">
                         <i class="fas fa-file-arrow-down"></i> Preuzmi CV
+                    </a>
+                    <a href="Haris-Milavica-CV-EN.pdf" target="_blank" class="btn-outline" hreflang="en" lang="en">
+                        <i class="fas fa-file-arrow-down"></i> CV (English)
                     </a>
                     <a href="https://github.com/harismili" target="_blank" class="btn-outline">
                         <i class="fab fa-github"></i> GitHub
@@ -83,10 +91,12 @@
             <div class="projects-grid">
                 <article class="project-item">
                     <div class="project-media" data-gallery>
-                        <a href="images/projects/led-arena-basketball.webp" class="project-cover" aria-haspopup="dialog" data-caption="LED prikaz Arena: košarka sa Shot Clockom">
-                            <img src="images/projects/led-cover.webp" alt="LED prikaz košarkaške utakmice u aplikaciji LED Scoreboard" width="800" height="450" loading="lazy">
-                            <span class="project-cover-count"><i class="fas fa-images"></i> 5 slika</span>
+                        <a href="images/projects/led-dvorana.webp" class="project-cover" aria-haspopup="dialog" data-caption="LED Scoreboard u dvorani: 4. kolo Premier lige, OK ORT Novo Sarajevo – OK Kula Gradačac; operater vodi utakmicu s laptopa">
+                            <img src="images/projects/led-cover.webp" alt="Sportska dvorana s LED semaforom koji najavljuje utakmicu Premier lige, a u prvom planu laptop s ekranom operatera" width="800" height="450" loading="lazy">
+                            <span class="project-cover-count"><i class="fas fa-images"></i> 7 slika</span>
                         </a>
+                        <a href="images/projects/led-najava.webp" data-caption="Najava utakmice na LED semaforu: grbovi, imena klubova i odbrojavanje do početka" hidden></a>
+                        <a href="images/projects/led-arena-basketball.webp" data-caption="LED prikaz Arena: košarka sa Shot Clockom" hidden></a>
                         <a href="images/projects/led-main-menu.webp" data-caption="Početni ekran: brzi start sporta, način rada i turniri" hidden></a>
                         <a href="images/projects/led-futsal-operator.webp" data-caption="Ekran operatera (futsal) s pregledom displeja uživo" hidden></a>
                         <a href="images/projects/led-arena-volleyball.webp" data-caption="LED prikaz Arena: odbojka" hidden></a>
@@ -94,34 +104,133 @@
                     </div>
                     <div class="project-header">
                         <h3>LED Scoreboard</h3>
-                        <span class="status status--done">Stabilno</span>
+                        <span class="status status--done">U upotrebi</span>
                     </div>
                     <p class="project-platforms">
                         <i class="fab fa-windows"></i> Windows
                         <i class="fab fa-android"></i> Android
-                        <span class="project-version">v2.0.0</span>
+                        <span class="project-version">v2.6.0</span>
                     </p>
-                    <p>Aplikacija za upravljanje sportskim semaforima u dvoranama. Operater upravlja mečom s telefona ili računara, a rezultat se u realnom vremenu prikazuje na LED panelu povezanom preko HDMI-ja. Razvija se kao diplomski rad.</p>
+                    <p>Program za LED semafor u sportskoj dvorani. Operater vodi utakmicu s računara ili telefona, a rezultat se uživo prikazuje na LED panelu. Radio je na utakmici odbojkaške Premier lige (fotografije u galeriji), a razvija se i kao diplomski rad.</p>
                     <ul class="project-highlights">
                         <li>Odbojka, košarka, rukomet i futsal po zvaničnim pravilima (FIVB, FIBA, IHF, FIFA), plus slobodni režim</li>
-                        <li>WebSocket server sa autoritativnim stanjem, više operatera istovremeno i povezivanje QR kodom</li>
-                        <li>Turniri (liga, kup, grupe + playoff), i na više terena istovremeno preko master računara</li>
-                        <li>Rezultat odbojke uživo iz e-Scoresheeta zapisničara, OBS overlay za live stream i PDF zapisnik utakmice</li>
-                        <li>Licenciranje vezano za uređaj (HMAC-SHA256), Windows installer i 164 automatska testa</li>
+                        <li>Više operatera preko WebSocketa i QR koda, turniri na više terena preko master računara i PDF zapisnik</li>
+                        <li>Rezultat i postave iz e-Scoresheeta zapisničara, OBS overlay i Overlay Studio za izgled grafike</li>
+                        <li>Stream s Android telefona na YouTube, Facebook ili RTMP server, s rezultatom preko slike i više kamera</li>
+                        <li>Licenca vezana za uređaj, automatska ažuriranja s provjerom SHA-256 i 274 automatska testa</li>
                     </ul>
                     <ul class="tech-tags" aria-label="Tehnologije">
                         <li>Dart</li>
                         <li>Flutter</li>
+                        <li>Kotlin</li>
                         <li>WebSockets</li>
-                        <li>PDF</li>
+                        <li>RTMP</li>
                         <li>Inno Setup</li>
                     </ul>
                     <div class="project-footer">
-                        <a href="https://github.com/harismili/led-scoreboard-releases/releases/latest" target="_blank" rel="noopener" class="btn-outline btn-small">
-                            <i class="fas fa-download"></i> Preuzmi za Windows i Android
-                        </a>
+                        <div class="project-links">
+                            <a href="https://github.com/harismili/led-scoreboard-releases/releases/latest" target="_blank" rel="noopener" class="btn-outline btn-small">
+                                <i class="fas fa-download"></i> Preuzmi
+                            </a>
+                            <a href="https://hmcode.ba/projekti/led-scoreboard" target="_blank" rel="noopener" class="project-more">Više na hmcode.ba <i class="fas fa-arrow-right"></i></a>
+                        </div>
                         <p class="project-private">
                             <i class="fas fa-lock"></i> Izvorni kod je privatan, a za korištenje je potrebna licenca. <a href="#contact">Kontaktiraj me</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-item">
+                    <div class="project-media" data-gallery>
+                        <a href="images/projects/rankarena-tesanj.webp" class="project-cover" aria-haspopup="dialog" data-caption="RankArena u Streljačkom klubu Tešanj, decembar 2026: poredak i deset staza na ekranu za gledaoce (imena su zamućena)">
+                            <img src="images/projects/rankarena-cover.webp" alt="Streljana s laptopima na stazama i velikim ekranom na kojem RankArena prikazuje poredak i mete; imena strijelaca su zamućena" width="800" height="450" loading="lazy">
+                            <span class="project-cover-count"><i class="fas fa-images"></i> 5 slika</span>
+                        </a>
+                        <a href="images/projects/rankarena-poredak-i-staze.webp" data-caption="Poredak i pregled staza zajedno (simulacija, imena su izmišljena)" hidden></a>
+                        <a href="images/projects/rankarena-staze.webp" data-caption="Pregled staza: meta s hicima, zadnji hitac, serije i ukupan rezultat" hidden></a>
+                        <a href="images/projects/rankarena-poredak.webp" data-caption="Poredak po pravilima ISSF, sa serijama ispod svakog imena" hidden></a>
+                        <a href="images/projects/rankarena-rezultati.webp" data-caption="Lista rezultata za štampu i PDF" hidden></a>
+                    </div>
+                    <div class="project-header">
+                        <h3>RankArena</h3>
+                        <span class="status status--done">U upotrebi</span>
+                    </div>
+                    <p class="project-platforms">
+                        <i class="fab fa-windows"></i> Windows
+                        <span class="project-version">v1.1.0</span>
+                    </p>
+                    <p>Program za streljane sa SIUS elektronskim metama: hici sa svih staza stižu uživo na jedan računar i prikazuju se gledaocima na velikom ekranu. Vodi i takmičenje, od prijava iz Excela do rezultata u PDF-u. U upotrebi je u Streljačkom klubu Tešanj.</p>
+                    <ul class="project-highlights">
+                        <li>Agent na laptopu svake staze (Windows servis, radi i na Windowsu 7) čita hice iz SIUSLane i šalje ih preko lokalne mreže</li>
+                        <li>Pregled staza, poredak i finale za gledaoce preko cijelog ekrana, TV-a ili LED zida</li>
+                        <li>Poredak, ekipe i finale s eliminacijama po pravilima ISSF; startne liste i rezultati u PDF-u</li>
+                        <li>Bodovi se čuvaju u desetinkama, bez grešaka decimalnih brojeva; više od 350 automatskih testova</li>
+                    </ul>
+                    <ul class="tech-tags" aria-label="Tehnologije">
+                        <li>C#</li>
+                        <li>.NET</li>
+                        <li>WPF</li>
+                        <li>WebView2</li>
+                        <li>JavaScript</li>
+                        <li>GSAP</li>
+                    </ul>
+                    <div class="project-footer">
+                        <div class="project-links">
+                            <a href="https://github.com/harismili/rankarena-releases/releases/latest" target="_blank" rel="noopener" class="btn-outline btn-small">
+                                <i class="fas fa-download"></i> Preuzmi
+                            </a>
+                            <a href="https://hmcode.ba/projekti/rankarena" target="_blank" rel="noopener" class="project-more">Više na hmcode.ba <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <p class="project-private">
+                            <i class="fas fa-lock"></i> Izvorni kod je privatan, a za korištenje je potrebna licenca. <a href="#contact">Kontaktiraj me</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project-item">
+                    <div class="project-media" data-gallery>
+                        <a href="images/projects/obilazak-mockup.webp" class="project-cover" aria-haspopup="dialog" data-caption="Web panel s pregledom lokacija uživo i Android aplikacija za čekiranje (demo podaci)">
+                            <img src="images/projects/obilazak-cover.webp" alt="Web panel Obilazak sa stanjem lokacija uživo i Android aplikacija za čekiranje" width="800" height="450" loading="lazy">
+                            <span class="project-cover-count"><i class="fas fa-images"></i> 7 slika</span>
+                        </a>
+                        <a href="images/projects/obilazak-panel-pregled.webp" data-caption="Pregled uživo: stanje lokacija, smjena i vremenska linija dana" hidden></a>
+                        <a href="images/projects/obilazak-panel-dnevnik.webp" data-caption="Dnevnik čekiranja s filterima i udaljenošću od lokacije" hidden></a>
+                        <a href="images/projects/obilazak-panel-izvjestaji.webp" data-caption="Mjesečni izvještaj po radniku, s izvozom u Excel i štampom" hidden></a>
+                        <a href="images/projects/obilazak-panel-upozorenja.webp" data-caption="Upozorenja za propušten obilazak i sumnjivo čekiranje" hidden></a>
+                        <a href="images/projects/obilazak-app-smjena.webp" data-caption="Aplikacija: lokacije u smjeni i vrijeme do sljedećeg obilaska" hidden></a>
+                        <a href="images/projects/obilazak-app-cekirano.webp" data-caption="Potvrda čekiranja NFC tagom" hidden></a>
+                    </div>
+                    <div class="project-header">
+                        <h3>Obilazak</h3>
+                        <span class="status status--done">U produkciji</span>
+                    </div>
+                    <p class="project-platforms">
+                        <i class="fab fa-android"></i> Android
+                        <i class="fas fa-globe"></i> Web
+                        <i class="fas fa-server"></i> Windows Server
+                        <span class="project-version">v1.6.0</span>
+                    </p>
+                    <p>Sistem za evidenciju obilazaka lokacija NFC tagom. Radnik prisloni službeni telefon na tag, a rukovodilac u web panelu odmah vidi ko je, gdje i kada obišao lokaciju. U produkciji je u javnom preduzeću u Sarajevu.</p>
+                    <ul class="project-highlights">
+                        <li>Čekiranje NFC tagom uz GPS provjeru, i bez interneta; smjene i prijava radnika PIN-om</li>
+                        <li>Pregled uživo, vremenska linija dana, upozorenja za propušten obilazak i mjesečni izvještaji s izvozom u Excel</li>
+                        <li>Node.js server na Windows Serveru u preduzeću provjerava čekiranja i rokove, a Firebase ostaje na besplatnom planu</li>
+                        <li>Telefon se podešava QR kodom; aplikacija i server se sami ažuriraju, uz potpisana izdanja</li>
+                    </ul>
+                    <ul class="tech-tags" aria-label="Tehnologije">
+                        <li>Kotlin</li>
+                        <li>Jetpack Compose</li>
+                        <li>TypeScript</li>
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>Firebase</li>
+                    </ul>
+                    <div class="project-footer">
+                        <div class="project-links">
+                            <a href="https://hmcode.ba/projekti/obilazak" target="_blank" rel="noopener" class="project-more">Više na hmcode.ba <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <p class="project-private">
+                            <i class="fas fa-lock"></i> Privatni repozitorij, kod dostupan na upit. <a href="#contact">Kontaktiraj me</a>
                         </p>
                     </div>
                 </article>
@@ -164,6 +273,9 @@
                         <li>AdMob</li>
                     </ul>
                     <div class="project-footer">
+                        <div class="project-links">
+                            <a href="https://hmcode.ba/projekti/netcam-toolkit" target="_blank" rel="noopener" class="project-more">Više na hmcode.ba <i class="fas fa-arrow-right"></i></a>
+                        </div>
                         <p class="project-private">
                             <i class="fas fa-lock"></i> Privatni repozitorij, kod dostupan na upit. <a href="#contact">Kontaktiraj me</a>
                         </p>
@@ -171,59 +283,83 @@
                 </article>
 
                 <article class="project-item">
-                    <div class="project-header">
-                        <h3>Obilazak</h3>
-                        <span class="status status--done">U produkciji</span>
+                    <div class="project-media" data-gallery>
+                        <a href="images/projects/fazor-kartica.webp" class="project-cover" aria-haspopup="dialog" data-caption="Fazor: elektro šema i proračun">
+                            <img src="images/projects/fazor-cover.webp" alt="Fazor, elektro šema i proračun" width="800" height="450" loading="lazy">
+                            <span class="project-cover-count"><i class="fas fa-images"></i> 5 slika</span>
+                        </a>
+                        <a href="images/projects/fazor-tabla.webp" data-caption="Razvodna tabla kao lista strujnih krugova (primjer projekta)" hidden></a>
+                        <a href="images/projects/fazor-sema.webp" data-caption="Jednopolna šema koju Fazor sam nacrta; krug s greškom je crven" hidden></a>
+                        <a href="images/projects/fazor-provjere.webp" data-caption="Provjere table s prijedlogom ispravke" hidden></a>
+                        <a href="images/projects/fazor-pad-napona.webp" data-caption="Kalkulator pada napona" hidden></a>
                     </div>
-                    <p class="project-platforms">
-                        <i class="fab fa-android"></i> Android
-                        <i class="fas fa-globe"></i> Web
-                    </p>
-                    <p>Sistem za evidenciju obilazaka parkinga za javno preduzeće u Sarajevu. Radnici se čekiraju NFC tagom na službenom telefonu, a rukovodilac prati obilaske, upozorenja i izvještaje na web panelu.</p>
-                    <ul class="project-highlights">
-                        <li>NFC i GPS čekiranje koje radi i bez signala</li>
-                        <li>Serverska validacija čekiranja i provjera propuštenih obilazaka svakih 5 minuta, uz push upozorenja</li>
-                        <li>Web panel: pregled uživo, vremenska linija dana, mjesečni izvještaji i izvoz u Excel</li>
-                        <li>Sigurnosna pravila baze pokrivena testovima, PIN-ovi hashirani (scrypt)</li>
-                    </ul>
-                    <ul class="tech-tags" aria-label="Tehnologije">
-                        <li>Kotlin</li>
-                        <li>Jetpack Compose</li>
-                        <li>TypeScript</li>
-                        <li>React</li>
-                        <li>Firebase</li>
-                    </ul>
-                    <div class="project-footer">
-                        <p class="project-private">
-                            <i class="fas fa-lock"></i> Privatni repozitorij, kod dostupan na upit. <a href="#contact">Kontaktiraj me</a>
-                        </p>
-                    </div>
-                </article>
-
-                <article class="project-item">
                     <div class="project-header">
                         <h3>Fazor</h3>
-                        <span class="status status--dev">U razvoju</span>
+                        <span class="status status--dev">Testiranje</span>
                     </div>
                     <p class="project-platforms">
                         <i class="fab fa-android"></i> Android
+                        <span class="project-version">v1.2.0</span>
                     </p>
-                    <p>Android aplikacija za električare i elektroinstalatere. Korisnik ne crta šemu: unese razvodnu tablu kao listu strujnih krugova, a aplikacija sve izračuna i provjeri, pa sama nacrta jednopolnu šemu, sastavnicu i raspored u ormaru.</p>
+                    <p>Android aplikacija za električare i elektroinstalatere. Korisnik ne crta šemu: unese razvodnu tablu kao listu strujnih krugova, a Fazor sve izračuna i provjeri, pa sam nacrta jednopolnu šemu, sastavnicu i raspored u ormaru. Testira se na Google Playu.</p>
                     <ul class="project-highlights">
-                        <li>Gotovo: kalkulatori snage i struje, Ohmovog zakona i troška struje, s unit testovima</li>
-                        <li>Slijedi: pad napona, presjek kabla po tabeli dozvoljenih struja i izbor osigurača</li>
-                        <li>Cilj: automatske provjere table i jednopolna šema u PDF-u i DXF-u, po evropskim IEC normama</li>
-                        <li>Sva logika u zasebnom Kotlin modulu bez Android zavisnosti, s vlastitim crtanjem šeme umjesto CAD i PDF biblioteka</li>
+                        <li>Kalkulatori: snaga i struja, pad napona, presjek kabla, izbor osigurača, petlja kvara, kompenzacija i trošak struje</li>
+                        <li>Razvodna tabla sa šablonima, provjerama po evropskim IEC normama i prijedlozima ispravke</li>
+                        <li>Jednopolna šema na ekranu, balans faza, raspored DIN modula u ormaru i sastavnica s cijenama</li>
+                        <li>Izvoz u PDF, CSV i DXF bez vanjskih biblioteka; logika u čistom Kotlin modulu, 589 automatskih testova</li>
                     </ul>
                     <ul class="tech-tags" aria-label="Tehnologije">
                         <li>Kotlin</li>
                         <li>Jetpack Compose</li>
                         <li>Hilt</li>
+                        <li>AdMob</li>
+                        <li>PDF i DXF</li>
                     </ul>
                     <div class="project-footer">
+                        <div class="project-links">
+                            <a href="https://hmcode.ba/projekti/fazor" target="_blank" rel="noopener" class="project-more">Više na hmcode.ba <i class="fas fa-arrow-right"></i></a>
+                        </div>
                         <p class="project-private">
                             <i class="fas fa-lock"></i> Privatni repozitorij, kod dostupan na upit. <a href="#contact">Kontaktiraj me</a>
                         </p>
+                    </div>
+                </article>
+
+                <article class="project-item">
+                    <div class="project-media" data-gallery>
+                        <a href="images/projects/hmcode-pocetna.webp" class="project-cover" aria-haspopup="dialog" data-caption="hmcode.ba: početna stranica">
+                            <img src="images/projects/hmcode-cover.webp" alt="Početna stranica hmcode.ba: Softver po mjeri vašeg posla" width="800" height="450" loading="lazy">
+                            <span class="project-cover-count"><i class="fas fa-images"></i> 3 slike</span>
+                        </a>
+                        <a href="images/projects/hmcode-projekti.webp" data-caption="Kartice projekata s primjerima proračuna" hidden></a>
+                        <a href="images/projects/hmcode-sport.webp" data-caption="HMCode Sport: LED Scoreboard za dvorane i turnire" hidden></a>
+                    </div>
+                    <div class="project-header">
+                        <h3>hmcode.ba</h3>
+                        <span class="status status--done">Objavljeno</span>
+                    </div>
+                    <p class="project-platforms">
+                        <i class="fas fa-globe"></i> Web
+                    </p>
+                    <p>Web stranica HMCode-a na bosanskom i engleskom: usluge, stranice svih projekata, ponuda HMCode Sport za dvorane i streljane, te politike privatnosti aplikacija za Google Play.</p>
+                    <ul class="project-highlights">
+                        <li>Statična stranica u Astru na Cloudflare Workers, bez kolačića za praćenje i bez vanjskih skripti</li>
+                        <li>Obrazac za upit preko vlastitog Workera, s Turnstile zaštitom i slanjem emaila</li>
+                        <li>Radi i bez JavaScripta i na telefonu od 360 px; Playwright test prolazi kroz sve stranice</li>
+                    </ul>
+                    <ul class="tech-tags" aria-label="Tehnologije">
+                        <li>Astro</li>
+                        <li>TypeScript</li>
+                        <li>Cloudflare Workers</li>
+                        <li>CSS</li>
+                        <li>Playwright</li>
+                    </ul>
+                    <div class="project-footer">
+                        <div class="project-links">
+                            <a href="https://hmcode.ba" target="_blank" rel="noopener" class="btn-outline btn-small">
+                                <i class="fas fa-arrow-up-right-from-square"></i> Otvori hmcode.ba
+                            </a>
+                        </div>
                     </div>
                 </article>
             </div>
@@ -232,7 +368,7 @@
                     <img src="images/hmcode/hmcode-lockup.svg" alt="HMCode" width="139" height="40" class="only-light">
                     <img src="images/hmcode/hmcode-lockup-on-dark.svg" alt="HMCode" width="139" height="40" class="only-dark">
                 </a>
-                <p>LED Scoreboard, NetCam Toolkit i Fazor objavljujem pod imenom <strong>HMCode</strong>, Sarajevo.<br>
+                <p>Sve aplikacije objavljujem pod imenom <strong>HMCode</strong>, Sarajevo.<br>
                     <a href="https://hmcode.ba" target="_blank" rel="noopener">hmcode.ba</a> · <a href="mailto:podrska@hmcode.ba">podrska@hmcode.ba</a>
                 </p>
             </div>
@@ -241,6 +377,15 @@
         <section id="experience">
             <h2>Iskustvo i obrazovanje</h2>
             <ol class="timeline">
+                <li class="timeline-item">
+                    <p class="timeline-date">2026 – danas</p>
+                    <h3>Razvoj softvera pod imenom HMCode</h3>
+                    <p class="timeline-place">Sarajevo · <a href="https://hmcode.ba" target="_blank" rel="noopener">hmcode.ba</a></p>
+                    <ul>
+                        <li>Specifikacija, razvoj, testiranje, objava i podrška za LED Scoreboard, RankArenu, Obilazak, NetCam Toolkit i Fazor</li>
+                        <li>Licence LED Scoreboarda i RankArene za dvorane, turnire i streljane (HMCode Sport)</li>
+                    </ul>
+                </li>
                 <li class="timeline-item">
                     <p class="timeline-date">2025 – danas</p>
                     <h3>Inžinjerska informatika</h3>
@@ -278,7 +423,7 @@
             <h2>Vještine</h2>
             <div class="skills-grid">
                 <div class="skill-group">
-                    <h3><i class="fas fa-mobile-screen"></i> Mobilne i desktop aplikacije</h3>
+                    <h3><i class="fas fa-mobile-screen"></i> Mobilne aplikacije</h3>
                     <ul class="tech-tags">
                         <li>Dart &amp; Flutter (napredno)</li>
                         <li>Kotlin</li>
@@ -289,11 +434,22 @@
                     </ul>
                 </div>
                 <div class="skill-group">
+                    <h3><i class="fab fa-windows"></i> Windows programi</h3>
+                    <ul class="tech-tags">
+                        <li>C# &amp; .NET</li>
+                        <li>WPF</li>
+                        <li>WebView2</li>
+                        <li>Windows servisi</li>
+                        <li>Flutter za Windows</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
                     <h3><i class="fas fa-globe"></i> Web</h3>
                     <ul class="tech-tags">
                         <li>TypeScript</li>
                         <li>React</li>
                         <li>Vite</li>
+                        <li>Astro</li>
                         <li>HTML &amp; CSS</li>
                         <li>JavaScript</li>
                     </ul>
@@ -301,10 +457,12 @@
                 <div class="skill-group">
                     <h3><i class="fas fa-server"></i> Backend i mreža</h3>
                     <ul class="tech-tags">
-                        <li>Firebase (Firestore, Cloud Functions, Auth, FCM)</li>
+                        <li>Firebase (Firestore, Auth, FCM)</li>
                         <li>Node.js</li>
+                        <li>Cloudflare Workers</li>
                         <li>WebSockets</li>
                         <li>TCP/UDP i multicast</li>
+                        <li>RTMP stream</li>
                     </ul>
                 </div>
                 <div class="skill-group">
@@ -312,7 +470,9 @@
                     <ul class="tech-tags">
                         <li>flutter_test (unit, widget, golden)</li>
                         <li>JUnit</li>
+                        <li>xUnit</li>
                         <li>Vitest</li>
+                        <li>Playwright</li>
                         <li>Testovi Firestore pravila</li>
                     </ul>
                 </div>
@@ -323,6 +483,7 @@
                         <li>Google Play Console</li>
                         <li>AdMob &amp; UMP</li>
                         <li>Inno Setup</li>
+                        <li>Automatska ažuriranja (SHA-256, potpis)</li>
                     </ul>
                 </div>
                 <div class="skill-group">
